@@ -1,0 +1,1 @@
+export const themeBlack = "#191919"
